@@ -22,15 +22,15 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroShrinkSignedCard" data-webild-section-id="HeroShrinkSignedCard-1" data-section="hero" data-scene>
         <HeroShrinkSignedCard
           introDelay={2.6}
-          eyebrow="SAN FRANCISCO & BAY AREA MOBILE DETAILING"
-          title="Wow Auto Detailers"
+          eyebrow="Gardena & LA Mobile Detailing"
+          title="HE-MO Mobile"
           serifTitle="Showroom Auto Detailing"
           primaryButton={{
             text: "Book Your Detail",
             href: "#contact-form-portrait"
           }}
           secondaryButton={{
-            text: "CALL (510) 397-9994",
+            text: "Call (213) 854-1560",
             href: "tel:+12138541560"
           }}
           imageSrc="https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797892896797-1a66tivl.jpg"
