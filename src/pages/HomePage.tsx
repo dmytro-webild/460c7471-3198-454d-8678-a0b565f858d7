@@ -33,7 +33,7 @@ export default function HomePage() {
             text: "Call (213) 854-1560",
             href: "tel:+12138541560"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/female-taxi-driver-paying-attention-road_23-2149236667.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797892896797-1a66tivl.jpg"
           imageAlt="close up of clean car headlight"
           marquee={[
             "We bring showroom shine to your driveway",
