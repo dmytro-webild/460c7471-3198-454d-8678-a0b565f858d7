@@ -52,49 +52,49 @@ export default function HomePage() {
           ]}
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193577.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893106977-klzik4jq.jpg",
               imageAlt: "Close up on car care process",
               caption: "2024 · Ceramic shield coating",
               orientation: "landscape"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193572.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893534729-cz5wrnt0.jpg",
               imageAlt: "Close up on car care process",
               caption: "2024 · Paint correction polish",
               orientation: "portrait"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/young-man-washing-car-carwash-station-outdoor_651396-2795.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893600829-slvzvcyu.jpg",
               imageAlt: "Young man washing car on carwash station outdoor",
               caption: "2024 · Interior steam extraction",
               orientation: "landscape"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/man-washing-his-car-garage_1157-26044.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893483451-7ycsv79j.jpg",
               imageAlt: "Man washing his car in a garage",
               caption: "2024 · Two-bucket foam wash",
               orientation: "portrait"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/man-washing-car-tire_23-2149316433.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893278821-jla70h29.jpg",
               imageAlt: "Man washing the car tire",
               caption: "2025 · Deep wheel rim detailing",
               orientation: "landscape"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193589.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893319247-4g87x21v.jpg",
               imageAlt: "Close up on car care process",
               caption: "2025 · Dashboard restoration",
               orientation: "portrait"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193578.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893390718-75b9oaaj.jpg",
               imageAlt: "Close up on car care process",
               caption: "2025 · Door jamb detailing",
               orientation: "landscape"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193570.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893464944-r6uo8aer.jpg",
               imageAlt: "Close up on car care process",
               caption: "2026 · Mirror finish inspection",
               orientation: "portrait"
