@@ -217,7 +217,7 @@ export default function HomePage() {
             {
               quote: "Awesome job on my Tesla paint correction. Mirror finish right in my driveway without any hassle.",
               name: "Rachel Fletcher",
-              role: "Tesla Owner, Palos Verdes",
+              role: "",
               imageSrc: "https://img.b2bpic.net/free-photo/woman-chosing-car-car-showroom_1303-29645.jpg"
             },
             {
