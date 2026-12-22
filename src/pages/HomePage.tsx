@@ -182,7 +182,7 @@ export default function HomePage() {
         <AboutTwoVoiceStatement
           monogram="WoW"
           label="OUR PROMISE"
-          text="We deliver flawless showroom finishes right to your driveway every single time."
+          text="WE DELIVER FLAWLESS SHOWROOM FINISHES AT OUR SAN FRANCISCO STUDIO EVERY SINGLE TIME."
           serifWords={[
             "showroom",
             "finishes"
