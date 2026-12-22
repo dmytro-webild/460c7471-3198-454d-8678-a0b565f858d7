@@ -22,8 +22,8 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroShrinkSignedCard" data-webild-section-id="HeroShrinkSignedCard-1" data-section="hero" data-scene>
         <HeroShrinkSignedCard
           introDelay={2.6}
-          eyebrow="WOW AUTO DETAILERS "
-          title="WOW AUTO DETAILERS"
+          eyebrow="SAN FRANCISCO MOBILE AUTO DETAILING "
+          title="JT MOBILE AUTO DETAILING"
           serifTitle="Showroom Auto Detailing"
           primaryButton={{
             text: "Book Your Detail",
