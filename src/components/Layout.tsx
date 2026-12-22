@@ -105,7 +105,7 @@ export default function Layout() {
               href: "#"
             },
             {
-              label: "50 12TH ST, SAN FRANCISCO, CA 94103",
+              label: "475 Moscow St, San Francisco, CA 94112",
               href: "#"
             }
           ]}
