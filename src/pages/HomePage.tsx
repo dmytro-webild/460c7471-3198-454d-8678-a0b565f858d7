@@ -211,7 +211,7 @@ export default function HomePage() {
             {
               quote: "Scheduled an interior detail on a 2013 Silverado, they did a great job, very thorough.",
               name: "Kevin L.",
-              role: "Silverado Owner, Gardena",
+              role: "",
               imageSrc: "https://img.b2bpic.net/free-photo/luxury-car-interior-brown-white-colors_181624-31196.jpg"
             },
             {
