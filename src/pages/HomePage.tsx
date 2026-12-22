@@ -192,9 +192,9 @@ export default function HomePage() {
 
       <div id="testimonial" data-webild-section="TestimonialFanStack" data-webild-section-id="TestimonialFanStack-1" data-section="testimonial">
         <TestimonialFanStack
-          monogram="HE-MO Mobile"
+          monogram="WOW AUTO DETAILERS"
           heavyTitle="TRUSTED BY"
-          serifTitle="LA Car Owners"
+          serifTitle="BAY AREA CAR OWNERS"
           items={[
             {
               quote: "Awesome job, took care of all the issues I wanted them to do. Would definitely recommend them, A1 service!",
