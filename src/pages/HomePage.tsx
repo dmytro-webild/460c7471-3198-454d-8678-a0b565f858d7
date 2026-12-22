@@ -82,7 +82,7 @@ export default function HomePage() {
               orientation: "landscape"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893319247-4g87x21v.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797969031034-6f367ntb.jpg",
               imageAlt: "Close up on car care process",
               caption: "2025 · Dashboard restoration",
               orientation: "portrait"
