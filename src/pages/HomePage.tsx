@@ -235,7 +235,7 @@ export default function HomePage() {
             {
               quote: "Self-contained rig with spot-free water means flawless results everywhere. Highest quality mobile detail.",
               name: "Connor Foster",
-              role: "Customer, Redondo Beach",
+              role: "",
               imageSrc: "https://img.b2bpic.net/free-photo/handsome-customer-car-dealership-posing_651396-1177.jpg"
             }
           ]}
