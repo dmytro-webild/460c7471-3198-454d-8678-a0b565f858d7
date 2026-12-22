@@ -199,7 +199,7 @@ export default function HomePage() {
             {
               quote: "Awesome job, took care of all the issues I wanted them to do. Would definitely recommend them, A1 service!",
               name: "Carlos M.",
-              role: "Verified Customer, Gardena",
+              role: "",
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193622.jpg"
             },
             {
