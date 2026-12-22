@@ -64,7 +64,7 @@ export default function HomePage() {
               orientation: "portrait"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893600829-slvzvcyu.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797968922825-56m6rq9j.jpg",
               imageAlt: "Young man washing car on carwash station outdoor",
               caption: "2024 · Interior steam extraction",
               orientation: "landscape"
