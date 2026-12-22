@@ -22,7 +22,7 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroShrinkSignedCard" data-webild-section-id="HeroShrinkSignedCard-1" data-section="hero" data-scene>
         <HeroShrinkSignedCard
           introDelay={2.6}
-          eyebrow="Gardena & LA Mobile Detailing"
+          eyebrow="GardeDetailingna & LA Mobile "
           title="WOW AUTO DETAILERS"
           serifTitle="Showroom Auto Detailing"
           primaryButton={{
