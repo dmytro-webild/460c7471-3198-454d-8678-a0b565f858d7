@@ -33,7 +33,7 @@ export default function HomePage() {
             text: "CALL (510) 397-9994",
             href: "tel:+12138541560"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797898433707-bzl51vwv.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797968223599-yywj1vxq.jpg"
           imageAlt="close up of clean car headlight"
           marquee={[
             "We bring showroom shine to your driveway",
