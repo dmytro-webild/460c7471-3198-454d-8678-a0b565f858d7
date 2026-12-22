@@ -36,15 +36,15 @@ export default function Layout() {
           }}
           contact={[
             {
-              label: "info@wowautodetailers.com",
+              label: "info@jtmobileautodetailing.com",
               href: "mailto:info@hemomobile.com"
             },
             {
-              label: "+1 (510) 397-9994",
+              label: "+1 (415) 510-9513",
               href: "tel:+12138541560"
             },
             {
-              label: "50 12th St, San Francisco, CA 94103",
+              label: "475 Moscow St, San Francisco, CA 94112",
               href: "#contact-form-portrait"
             }
           ]}
