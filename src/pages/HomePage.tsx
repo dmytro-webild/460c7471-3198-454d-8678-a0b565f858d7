@@ -52,7 +52,7 @@ export default function HomePage() {
           ]}
           items={[
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797898809922-l9oxj25x.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797968781438-8vav39fq.jpg",
               imageAlt: "Close up on car care process",
               caption: "Ceramic shield coating",
               orientation: "landscape"
