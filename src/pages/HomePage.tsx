@@ -58,7 +58,7 @@ export default function HomePage() {
               orientation: "landscape"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893534729-cz5wrnt0.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797899001216-rat6ycb9.jpg",
               imageAlt: "Close up on car care process",
               caption: "2024 · Paint correction polish",
               orientation: "portrait"
