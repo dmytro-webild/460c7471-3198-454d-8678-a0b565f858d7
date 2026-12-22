@@ -66,7 +66,7 @@ export default function Layout() {
               href: "#pricing-silver-tiers"
             },
             {
-              label: "THE WOW DIFFERENCE",
+              label: "THE JT DIFFERENCE",
               href: "#gallery"
             },
             {
