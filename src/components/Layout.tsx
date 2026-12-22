@@ -36,15 +36,15 @@ export default function Layout() {
           }}
           contact={[
             {
-              label: "info@hemomobile.com",
+              label: "info@wowautodetailers.com",
               href: "mailto:info@hemomobile.com"
             },
             {
-              label: "+1 (213) 854-1560",
+              label: "+1 (510) 397-9994",
               href: "tel:+12138541560"
             },
             {
-              label: "2808 141st Pl, Gardena, CA 90249",
+              label: "50 12th St, San Francisco, CA 94103",
               href: "#contact-form-portrait"
             }
           ]}
