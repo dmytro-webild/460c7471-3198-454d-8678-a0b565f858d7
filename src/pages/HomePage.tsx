@@ -72,7 +72,7 @@ export default function HomePage() {
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797968963944-osfuind3.jpg",
               imageAlt: "Man washing his car in a garage",
-              caption: "2024 · Two-bucket foam wash",
+              caption: "Two-bucket foam wash",
               orientation: "portrait"
             },
             {
