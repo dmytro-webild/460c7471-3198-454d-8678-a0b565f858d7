@@ -76,7 +76,7 @@ export default function HomePage() {
               orientation: "portrait"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797898853802-vogt0i5k.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797969006793-cnwgv6g9.jpg",
               imageAlt: "Man washing the car tire",
               caption: "2025 · Deep wheel rim detailing",
               orientation: "landscape"
