@@ -88,7 +88,7 @@ export default function HomePage() {
               orientation: "portrait"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797898947050-sh2oly0o.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797969093369-16ol6kb7.jpg",
               imageAlt: "Close up on car care process",
               caption: "2025 · Door jamb detailing",
               orientation: "landscape"
