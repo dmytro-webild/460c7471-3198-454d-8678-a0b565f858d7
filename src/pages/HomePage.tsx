@@ -70,13 +70,13 @@ export default function HomePage() {
               orientation: "landscape"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893483451-7ycsv79j.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797898826829-r0krvzzb.jpg",
               imageAlt: "Man washing his car in a garage",
               caption: "2024 · Two-bucket foam wash",
               orientation: "portrait"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893278821-jla70h29.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797898853802-vogt0i5k.jpg",
               imageAlt: "Man washing the car tire",
               caption: "2025 · Deep wheel rim detailing",
               orientation: "landscape"
@@ -88,13 +88,13 @@ export default function HomePage() {
               orientation: "portrait"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893390718-75b9oaaj.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797898947050-sh2oly0o.jpg",
               imageAlt: "Close up on car care process",
               caption: "2025 · Door jamb detailing",
               orientation: "landscape"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797893464944-r6uo8aer.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797898960428-z36ah372.jpg",
               imageAlt: "Close up on car care process",
               caption: "2026 · Mirror finish inspection",
               orientation: "portrait"
