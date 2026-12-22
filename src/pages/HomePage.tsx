@@ -229,7 +229,7 @@ export default function HomePage() {
             {
               quote: "Interior steam sanitation eliminated all pet hair and odors completely. Outstanding doorstep service.",
               name: "James Brooks",
-              role: "SUV Owner, Manhattan Beach",
+              role: "",
               imageSrc: "https://img.b2bpic.net/free-photo/modern-man-car_23-2147986209.jpg"
             },
             {
