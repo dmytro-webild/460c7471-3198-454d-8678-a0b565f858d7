@@ -90,7 +90,7 @@ export default function HomePage() {
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797969093369-16ol6kb7.jpg",
               imageAlt: "Close up on car care process",
-              caption: "2025 · Door jamb detailing",
+              caption: "Door jamb detailing",
               orientation: "landscape"
             },
             {
