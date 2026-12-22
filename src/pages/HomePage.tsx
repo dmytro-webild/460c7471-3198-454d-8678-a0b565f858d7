@@ -30,7 +30,7 @@ export default function HomePage() {
             href: "#contact-form-portrait"
           }}
           secondaryButton={{
-            text: "Call (213) 854-1560",
+            text: "CALL (510) 397-9994",
             href: "tel:+12138541560"
           }}
           imageSrc="https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797898433707-bzl51vwv.jpg"
