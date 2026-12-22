@@ -223,7 +223,7 @@ export default function HomePage() {
             {
               quote: "The ceramic shield package is worth every penny. Deep shine and rain slides right off the hood.",
               name: "Imogen Turner",
-              role: "Porsche Owner, Torrance",
+              role: "",
               imageSrc: "https://img.b2bpic.net/free-photo/attractive-woman-sitting-her-car_1303-27449.jpg"
             },
             {
