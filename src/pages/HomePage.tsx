@@ -180,7 +180,7 @@ export default function HomePage() {
 
       <div id="about" data-webild-section="AboutTwoVoiceStatement" data-webild-section-id="AboutTwoVoiceStatement-1" data-section="about">
         <AboutTwoVoiceStatement
-          monogram="HM"
+          monogram="WoW"
           label="OUR PROMISE"
           text="We deliver flawless showroom finishes right to your driveway every single time."
           serifWords={[
