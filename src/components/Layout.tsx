@@ -101,7 +101,7 @@ export default function Layout() {
           buttonHref="#contact-form-portrait"
           legal={[
             {
-              label: "Wow Auto Detailers",
+              label: "JT MOBILE AUTO DETAILING",
               href: "#"
             },
             {
