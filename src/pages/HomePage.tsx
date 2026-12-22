@@ -24,7 +24,7 @@ export default function HomePage() {
           introDelay={2.6}
           eyebrow="SAN FRANCISCO MOBILE AUTO DETAILING "
           title="JT MOBILE AUTO DETAILING"
-          serifTitle="Showroom Auto Detailing"
+          serifTitle="Showroom Mobile Detailing"
           primaryButton={{
             text: "Book Your Detail",
             href: "#contact-form-portrait"
