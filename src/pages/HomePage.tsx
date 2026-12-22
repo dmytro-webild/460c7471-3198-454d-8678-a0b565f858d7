@@ -84,7 +84,7 @@ export default function HomePage() {
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797969031034-6f367ntb.jpg",
               imageAlt: "Close up on car care process",
-              caption: "2025 · Dashboard restoration",
+              caption: "Dashboard restoration",
               orientation: "portrait"
             },
             {
