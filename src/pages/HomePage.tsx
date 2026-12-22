@@ -205,7 +205,7 @@ export default function HomePage() {
             {
               quote: "Definitely recommend! The best part is they come to your house so you don't have to wait somewhere.",
               name: "Brandon R.",
-              role: "Verified Customer, South Bay",
+              role: "",
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-care-process_23-2149193591.jpg"
             },
             {
