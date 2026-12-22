@@ -45,7 +45,7 @@ export default function HomePage() {
 
       <div id="gallery" data-webild-section="GallerySidewaysColourRun" data-webild-section-id="GallerySidewaysColourRun-1" data-section="gallery" data-scene data-gallery>
         <GallerySidewaysColourRun
-          statement="Bespoke mobile detailing across Gardena and Los Angeles."
+          statement="Bespoke studio detailing across San Francisco and the Bay Area."
           statementEmphasis={[
             "mobile",
             "detailing"
