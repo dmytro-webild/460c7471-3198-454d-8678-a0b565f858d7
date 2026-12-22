@@ -96,7 +96,7 @@ export default function HomePage() {
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797968852152-64em1fn7.jpg",
               imageAlt: "Close up on car care process",
-              caption: "2026 · Mirror finish inspection",
+              caption: "Mirror finish inspection",
               orientation: "portrait"
             }
           ]}
