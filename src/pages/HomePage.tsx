@@ -54,7 +54,7 @@ export default function HomePage() {
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797898809922-l9oxj25x.jpg",
               imageAlt: "Close up on car care process",
-              caption: "2024 · Ceramic shield coating",
+              caption: "Ceramic shield coating",
               orientation: "landscape"
             },
             {
