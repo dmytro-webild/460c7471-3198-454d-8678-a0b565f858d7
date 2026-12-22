@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="flat" data-card="glass" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarMonogramSilver
-          brand="HE-MO Mobile"
+          brand="WOW AUTO DETAILERS"
           navItems={[
             {
               name: "Overview",
