@@ -192,7 +192,7 @@ export default function HomePage() {
 
       <div id="testimonial" data-webild-section="TestimonialFanStack" data-webild-section-id="TestimonialFanStack-1" data-section="testimonial">
         <TestimonialFanStack
-          monogram="WOW AUTO DETAILERS"
+          monogram="JT MOBILE AUTO DETAILING"
           heavyTitle="TRUSTED BY"
           serifTitle="BAY AREA CAR OWNERS"
           items={[
