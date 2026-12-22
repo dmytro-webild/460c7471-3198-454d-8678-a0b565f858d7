@@ -56,7 +56,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterTabPanel
           titleHeavy="SHOWROOM FINISH"
-          titleSerif="delivered to you."
+          titleSerif="IN SAN FRANCISCO."
           imageSrc="https://img.b2bpic.net/free-photo/beautiful-car-polishing-service_23-2149212247.jpg"
           imageAlt="Professional car detailing specialist polishing luxury black car paint"
           pagesTitle="Services & Info"
@@ -66,7 +66,7 @@ export default function Layout() {
               href: "#pricing-silver-tiers"
             },
             {
-              label: "The HE-MO Difference",
+              label: "THE WOW DIFFERENCE",
               href: "#gallery"
             },
             {
@@ -101,11 +101,11 @@ export default function Layout() {
           buttonHref="#contact-form-portrait"
           legal={[
             {
-              label: "© 2026 HE-MO Mobile Car Detailing",
+              label: "Wow Auto Detailers",
               href: "#"
             },
             {
-              label: "2808 141st Pl, Gardena, CA 90249",
+              label: "50 12TH ST, SAN FRANCISCO, CA 94103",
               href: "#"
             }
           ]}
