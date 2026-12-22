@@ -33,7 +33,7 @@ export default function HomePage() {
             text: "CALL (415) 510-9513",
             href: "tel:+12138541560"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797968375562-n68b47ur.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3LyuwtSdeA1S0DrZNtiJxgh8OVC/uploaded-1797970014134-t5nme8n0.jpg"
           imageAlt="close up of clean car headlight"
           marquee={[
             "We bring showroom shine to your driveway",
