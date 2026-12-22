@@ -23,7 +23,7 @@ export default function HomePage() {
         <HeroShrinkSignedCard
           introDelay={2.6}
           eyebrow="Gardena & LA Mobile Detailing"
-          title="HE-MO Mobile"
+          title="WOW AUTO DETAILERS"
           serifTitle="Showroom Auto Detailing"
           primaryButton={{
             text: "Book Your Detail",
